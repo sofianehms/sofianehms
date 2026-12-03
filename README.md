@@ -27,7 +27,7 @@ Currently looking for a summer internship from June 2027
 
 ## [🤝 SideTeam *(2026)*](https://github.com/sofianehms/sideteam)
 
-A Claude Code plugin that lets Claude hand coding tasks to Codex, OpenCode or a local Ollama model. Each task runs in its own Git worktree and has to pass your tests, so you review a diff and decide whether to apply it.
+A Claude Code plugin that lets Claude hand coding tasks to Codex, OpenCode or a local Ollama model, which saves your Claude tokens. Each task runs in its own Git worktree and has to pass your tests, so you review a diff and decide whether to apply it.
 
 <p align="center">
 	<a href="https://github.com/sofianehms/sideteam"><img src="assets/sideteam.jpg" width="720" alt="SideTeam: a central orange circle branching out to three engines, codex, gemini and ollama, under the tagline Delegate the work. Save tokens."></a>
@@ -37,7 +37,7 @@ A Claude Code plugin that lets Claude hand coding tasks to Codex, OpenCode or a 
 
 ## [🎬 Where to Watch *(2026)*](https://github.com/sofianehms/wheretowatch)
 
-A web app to check where a movie or series streams, in your country or abroad. It compares two data sources and only says "Not found" for countries they actually cover.
+Type a movie or series title and see right away which streaming services offer it, in which countries, and with which audio and subtitle languages. It compares two data sources and only says "Not found" for countries they actually cover.
 
 <p align="center">
 	<a href="https://github.com/sofianehms/wheretowatch"><img src="assets/wheretowatch.jpg" width="720" alt="Where to Watch: a search box with the title Harbour Lights and a result card listing availability in France, the United States, the United Kingdom and Japan"></a>
@@ -47,7 +47,7 @@ A web app to check where a movie or series streams, in your country or abroad. I
 
 ## [⚡ Fablify *(2026)*](https://github.com/sofianehms/fablify)
 
-A Claude Code toolkit that checks the agent's work before it can stop. It runs your tests, then checks that the new tests would have failed on the old code.
+A Claude Code toolkit that aims to bring Opus closer to Fable. It checks the agent's work before it can stop: it runs your tests, then checks that the new tests would have failed on the old code.
 
 <p align="center">
 	<a href="https://github.com/sofianehms/fablify"><img src="assets/fablify.jpg" width="720" alt="Fablify, a Claude Code toolkit: a filled circle labelled opus inside a dashed outer circle labelled fable, under the tagline Bring Opus closer to Fable."></a>
