@@ -27,7 +27,7 @@ Currently looking for a summer internship from June 2027
 
 ## [🤝 SideTeam *(2026)*](https://github.com/sofianehms/sideteam)
 
-A Claude Code plugin that lets Claude hand coding tasks to Codex, OpenCode or a local Ollama model, which saves your Claude tokens. Each task runs in its own Git worktree and has to pass your tests, so you review a diff and decide whether to apply it.
+A Claude Code plugin that lets Claude hand coding tasks to Codex, OpenCode or a local Ollama model to save Claude tokens. Each task runs in its own Git worktree and has to pass your tests, so you review a diff and decide whether to apply it.
 
 <p align="center">
 	<a href="https://github.com/sofianehms/sideteam"><img src="assets/sideteam.jpg" width="720" alt="SideTeam: a central orange circle branching out to three engines, codex, gemini and ollama, under the tagline Delegate the work. Save tokens."></a>
