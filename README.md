@@ -23,17 +23,43 @@ Currently looking for a summer internship from June 2027
 
 <br/>
 
+# 📂 Projects
+
+## [🤝 SideTeam *(2026)*](https://github.com/sofianehms/sideteam)
+
+A Claude Code plugin that lets Claude hand coding tasks to Codex, OpenCode or a local Ollama model to save Claude tokens. Each task runs in its own Git worktree and has to pass your tests, so you review a diff and decide whether to apply it.
+
+<p align="center">
+	<a href="https://github.com/sofianehms/sideteam"><img src="assets/sideteam.jpg" width="720" alt="SideTeam: a central orange circle branching out to three engines, codex, gemini and ollama, under the tagline Delegate the work. Save tokens."></a>
+</p>
+
+<br/>
+
+## [🎬 Where to Watch *(2026)*](https://github.com/sofianehms/wheretowatch)
+
+Type a movie or series title and see right away which streaming services offer it, in which countries, and with which audio and subtitle languages. It compares two data sources and only says "Not found" for countries they actually cover.
+
+<p align="center">
+	<a href="https://github.com/sofianehms/wheretowatch"><img src="assets/wheretowatch.jpg" width="720" alt="Where to Watch: a search box with the title Harbour Lights and a result card listing availability in France, the United States, the United Kingdom and Japan"></a>
+</p>
+
+<br/>
+
+## [⚡ Fablify *(2026)*](https://github.com/sofianehms/fablify)
+
+A Claude Code toolkit that aims to bring Opus closer to Fable. It checks the agent's work before it can stop: it runs your tests, then checks that the new tests would have failed on the old code.
+
+<p align="center">
+	<a href="https://github.com/sofianehms/fablify"><img src="assets/fablify.jpg" width="720" alt="Fablify, a Claude Code toolkit: a filled circle labelled opus inside a dashed outer circle labelled fable, under the tagline Bring Opus closer to Fable."></a>
+</p>
+
+<br/>
+
 <!-- ============================================================
-  FEATURED PROJECTS (hidden for now): remove these comment markers
-  to show the section again. Keep 1 to 3 projects, best first.
-  To add a project, copy the "PROJECT BLOCK" template at the bottom
-  of this file and paste it right below the heading. With more than
-  3 featured projects, move the oldest one to "More projects".
-  Nosite is hidden until the site works again.
+  NOSITE (hidden until the site works again): move this block
+  above the first project, without the comment markers, to show it.
 
-## 📌 Featured
-
-### [🗺️ Nosite](https://www.nosite.fr)
+## [🗺️ Nosite *(2026)*](https://www.nosite.fr)
 
 A web app that finds local businesses around an address with no website, or an outdated one, so web designers know who to contact first. It has accounts, a saved prospect list and paid plans (French interface).
 
@@ -43,44 +69,31 @@ Each site it finds gets a **freshness score from 0 to 100** built from seven wei
 	<a href="https://www.nosite.fr"><img src="assets/nosite.jpg" width="720" alt="Nosite landing page: a headline about finding clients before the competition, with a free trial button"></a>
 </p>
 
-**[Live](https://www.nosite.fr)** · Next.js, Express, TypeScript, PostgreSQL, Redis
-
 <br/>
 
 ============================================================= -->
 
 <!-- ============================================================
-  MORE PROJECTS (secondary section): keep it commented out until
-  it holds at least one project, then remove the comment markers.
-
-## 🗂️ More projects
-
-* **[{emoji} {Project name}](https://github.com/sofianehms/{repo})**: {one sentence: what it does}. {Stack or year, optional.}
-
-============================================================= -->
-
-<!-- ============================================================
-  PROJECT BLOCK TEMPLATE (copy everything between the two lines)
-  - Title: links to the demo if there is one, otherwise to the repo.
-  - Picture: optional. Store it in assets/ (1440 px wide, 2:1, JPEG
-    for screenshots), always with a descriptive alt text. Delete the
-    <p> block if there is no real, readable visual.
-  - Links: keep only the ones that exist (Live, Demo, Code, Write-up).
+  PROJECT TEMPLATE: copy everything between the two lines and paste
+  it below the last project (newest first, or order by interest).
+  Same shape for every entry: a clickable title with its year, then
+  two sentences. Sentence 1: what someone can do with it. Sentence 2:
+  one distinctive, verifiable technical detail.
 ------------------------------------------------------------------
 
-### [{emoji} {Project name}]({demo or repo URL})
+## [{emoji} {Project name} *({year})*](https://github.com/sofianehms/{repo})
 
-{One or two sentences: what it lets someone do, and for whom.}
-
-{One verifiable technical detail that makes people want to open the repo.}
+{What someone can do with it.} {One technical detail checked in the code.}
 
 <p align="center">
-	<a href="{demo or repo URL}"><img src="assets/{image}.jpg" width="720" alt="{What the picture shows}"></a>
+	<a href="https://github.com/sofianehms/{repo}"><img src="assets/{image}.jpg" width="500" alt="{What the picture shows}"></a>
 </p>
-
-**[Live]({demo URL})** · **[Code](https://github.com/sofianehms/{repo})** · {Main tools}
 
 <br/>
 
 ------------------------------------------------------------------
+  To add a screenshot to an existing project, paste the <p> block
+  above between its description and its <br/>. Store the image in
+  assets/ (JPEG, about 1440 px wide, 2:1) and write a real alt text.
+  Add a "Live" link only if the page works without setup.
 ============================================================= -->
