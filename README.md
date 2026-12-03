@@ -29,11 +29,29 @@ Currently looking for a summer internship from June 2027
 
 Hand routine coding tasks from Claude Code to Codex, OpenCode or a local Ollama model, and read the result as a diff before anything touches your branch. Each task runs on its own `sideteam/<id>` Git worktree and must pass your project's tests, and applying it is a `--no-ff` merge that refuses to run over your uncommitted changes.
 
+<p align="center">
+	<a href="https://github.com/sofianehms/sideteam"><img src="assets/sideteam.jpg" width="720" alt="SideTeam: a central orange circle branching out to three engines, codex, gemini and ollama, under the tagline Delegate the work. Save tokens."></a>
+</p>
+
 <br/>
 
 ## [🎬 Where to Watch *(2026)*](https://github.com/sofianehms/wheretowatch)
 
 Search a movie or series and see where it streams: one service across every covered country, or every subscription, free, rental and purchase offer in your own country. It is a static, installable web app with no backend that cross-checks two availability sources in the browser, and it only says "Not found" where a source actually covers the country, otherwise "Not enough data".
+
+<p align="center">
+	<a href="https://github.com/sofianehms/wheretowatch"><img src="assets/wheretowatch.jpg" width="720" alt="Where to Watch: a search box with the title Harbour Lights and a result card listing availability in France, the United States, the United Kingdom and Japan"></a>
+</p>
+
+<br/>
+
+## [⚡ Fablify *(2026)*](https://github.com/sofianehms/fablify)
+
+Make Claude Code prove its work: a Stop hook runs your test command and refuses to let a turn end while it fails. Its "can-fail" check replays each changed test against the previous revision in a disposable checkout and flags tests that already pass without the change.
+
+<p align="center">
+	<a href="https://github.com/sofianehms/fablify"><img src="assets/fablify.jpg" width="720" alt="Fablify, a Claude Code toolkit: a filled circle labelled opus inside a dashed outer circle labelled fable, under the tagline Bring Opus closer to Fable."></a>
+</p>
 
 <br/>
 
