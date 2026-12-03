@@ -11,6 +11,7 @@ Hi! I'm **Sofiane**, a software engineering student in Paris. I focus on **AI an
 
 Currently looking for a summer internship from June 2027
 
+
 <br/>
 
 # 📭 Contact
@@ -19,6 +20,9 @@ Currently looking for a summer internship from June 2027
 	<a href="https://www.linkedin.com/in/sofianehoummass/"><img src="https://img.shields.io/badge/-LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 	<span>&nbsp;</span>
 	<a href="mailto:prosofianehms@gmail.com"><img src="https://img.shields.io/badge/-GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: prosofianehms@gmail.com"></a>
+	<span>&nbsp;</span>
+	<a href="https://www.x.com/sofianehms"><img src="https://img.shields.io/badge/X%2FTwitter-black?style=for-the-badge&logo=x&logoColor=white" alt="X/Twitter"></a>
+
 </p>
 
 <br/>
